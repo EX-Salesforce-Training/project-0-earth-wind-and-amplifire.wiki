@@ -1,8 +1,8 @@
 6/30/2021
 
-Most of the team are still working on their ER Diagrams
-Consensus is that Harvey’s example provided some clarity in how to approach this
-Found ERDPlus to assist in ER Diagramming
+Most of the team are still working on their ER Diagrams.
+The consensus is that Harvey’s example provided some clarity in how to approach creating this.
+We found ERDPlus.com to assist in ER Diagramming.
 
 
 
