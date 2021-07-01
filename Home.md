@@ -1,3 +1,13 @@
+7/01/2021
+
+Zack: Finished ERD, working on playground, adding objects, no roadblocks
+Blake: Finished ERD, working on playground, adding objects, no roadblocks
+Kevin: Finished ERD, created playground, no roadblocks
+Greg: Finished ERD, added junctions to clean it up, created playground, adding objects, no roadblocks
+Sajin: Finished ERD, created playground, no roadblocks
+Joseph: Finished ERD, created playground, adding objects, no roadblocks
+
+
 6/30/2021
 
 Most of the team are still working on their ER Diagrams.
