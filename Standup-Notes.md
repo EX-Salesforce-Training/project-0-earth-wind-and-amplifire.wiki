@@ -1,3 +1,12 @@
+7/02/2021
+
+* Blake: Still working on data model, maybe overthought it
+* Zack: Working on objects and adding fields
+* Sajin: established relationships between objects, adding in fields 
+* Greg: Added objects to playground, still has a few more to add
+* Joseph: added objects, working out relationships, expects to be done by the end of the day
+* Kevin: Added objects, has most of the fields worked out in his head, expects to have them added by the end of the day
+
 7/01/2021
 
 * Zack: Finished ERD, working on playground, adding objects, no roadblocks
