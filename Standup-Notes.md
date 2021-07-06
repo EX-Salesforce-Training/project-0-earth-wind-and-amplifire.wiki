@@ -1,3 +1,13 @@
+7/06/2021
+
+* Blake: Didn't quite get security where he wanted it to be, UI could use some work 
+* Sajin: Trouble with security, UI could be better, finished it last night
+* Kevin: Finished the project, not ecstatic with the UI, needs dynamic form
+* Greg: Finished, feels like he needs better security settings
+* Joseph: Finished, not sure he hit every checkbox
+* Zack: 95% finished with UI, could be considered "done" but more polish needed
+
+
 7/02/2021
 
 * Blake: Still working on data model, maybe overthought it
