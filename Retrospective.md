@@ -1,3 +1,5 @@
+
+7/06/2021
 * Many team members wished they had focused more on trailblazer
 * Agreement that trailheads helped do p0
 * Attempting the trailheads without looking at the walkthrough was a nice trick for success
