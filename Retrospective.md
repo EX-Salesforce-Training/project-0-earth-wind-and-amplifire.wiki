@@ -8,3 +8,4 @@
 * Using a googledoc to take notes during lectures -- getting general ideas down to review later
 * Found that studying more than an hour each day was essential to passing
 * More emphasis should've gone into studying security
+* Road block with security in P0
