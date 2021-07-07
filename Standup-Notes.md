@@ -1,3 +1,13 @@
+7/07/2021
+
+Blake: Spent a ton of time fixing security issues, updated UI in p0, did trailheads, no roadblocks
+Greg: Went through security trailhead, redid profiles in p0, no roadblocks
+Kevin: Added dynamic forms, added new profiles + new users to p0, did security trailheads, no roadblocks
+Sajin: Reviewed project for issues, no roadblocks
+Joseph: Had issues figuring out Git, worked on trailhead, no roadblocks
+Zack: Finished the last bit of p0, worked on trailhead, no roadblocks
+
+
 7/06/2021
 
 * Blake: Didn't quite get security where he wanted it to be, UI could use some work 
