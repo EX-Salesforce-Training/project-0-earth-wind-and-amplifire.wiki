@@ -5,6 +5,7 @@
 * Greg: worked on apex coding last night, had some trouble with Git but worked it out, got through coding examples, no roadblocks
 * Kevin: worked on coding challenge after end of day, some difficulties but reviewed the recording and figured it out
 * Zack: finished up coding challenge, fixed up some issues, deep dived into trailhead for next topic
+* Sajin: Finishing up with the coding challenges
 
 7/07/2021
 
