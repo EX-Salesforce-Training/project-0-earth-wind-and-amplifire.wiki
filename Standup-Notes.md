@@ -1,3 +1,11 @@
+7/08/2021
+
+* Blake: not as much progress as he would've liked, wrapping up the code from yesterday, grinding trailheads, refining p0 although it's done
+* Joseph: grinding trailheads, having trouble with the apex code
+* Greg: worked on apex coding last night, had some trouble with Git but worked it out, got through coding examples, no roadblocks
+* Kevin: worked on coding challenge after end of day, some difficulties but reviewed the recording and figured it out
+* Zack: finished up coding challenge, fixed up some issues, deep dived into trailhead for next topic
+
 7/07/2021
 
 * Blake: Spent a ton of time fixing security issues, updated UI in p0, did trailheads, no roadblocks
