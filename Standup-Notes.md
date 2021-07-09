@@ -1,3 +1,13 @@
+7/09/2021
+
+* Blake: Going through trailheads, finding new things to refine his project with, no roadblocks
+* Joseph: Worked on trailheads, spent time understanding queries, APEX starting to make sense, no roadblocks
+* Greg: Worked on trailheads, no roadblocks
+* Kevin: Completed a trailhead, reviewed the recordings, had some issues with APEX syntax, no roadblocks
+* Zack: completed a few trailheads, no roadblocks
+* Sajin: 
+
+
 7/08/2021
 
 * Blake: not as much progress as he would've liked, wrapping up the code from yesterday, grinding trailheads, refining p0 although it's done
