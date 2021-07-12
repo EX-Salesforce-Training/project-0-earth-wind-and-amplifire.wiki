@@ -13,8 +13,6 @@
 * Greg: Worked on trailheads, no roadblocks
 * Kevin: Completed a trailhead, reviewed the recordings, had some issues with APEX syntax, no roadblocks
 * Zack: completed a few trailheads, no roadblocks
-* Sajin: 
-
 
 7/08/2021
 
