@@ -1,4 +1,14 @@
 
+7/12/2021
+
+* Should have updated out Kanban board more. We were a bit lackluster on that
+* Found that trailhead was still a useful tool for reviewing the material
+* Reading ahead and jumping on topics we were going to cover was useful
+* Would have been beneficial to jump onto the triggers portion of p0 sooner
+* Would have been beneficial to have spent more time practicing for interview questions
+* More effort should have been put into studying triggers
+* 
+
 7/06/2021
 * Many team members wished they had focused more on trailblazer
 * Agreement that trailheads helped do p0
