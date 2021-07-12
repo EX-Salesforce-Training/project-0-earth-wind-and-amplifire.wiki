@@ -1,3 +1,11 @@
+7/12/2021
+
+* Blake: Worked on P0 and studying over the weekend, confident on the quiz, no roadblocks
+* Joseph: Worked on P0, studied up on triggers, studied for QC and the test today, no roadblocks
+* Greg: Finished up the challenges from last week, worked on trailheads, went through salesforce docs to study for test, no roadblocks
+* Zack: Worked on P0, studied over the weekend, did trailheads, no roadblocks
+* Nassirou: studied over the weekend, worked on p0, did trailheads to find examples of triggers, no roadblocks
+
 7/09/2021
 
 * Blake: Going through trailheads, finding new things to refine his project with, no roadblocks
