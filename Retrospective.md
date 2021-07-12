@@ -7,7 +7,6 @@
 * Would have been beneficial to jump onto the triggers portion of p0 sooner
 * Would have been beneficial to have spent more time practicing for interview questions
 * More effort should have been put into studying triggers
-* 
 
 7/06/2021
 * Many team members wished they had focused more on trailblazer
