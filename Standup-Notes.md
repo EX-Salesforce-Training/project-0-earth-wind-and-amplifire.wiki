@@ -1,3 +1,11 @@
+7/13/2021
+
+* Blake: went through salesforce org to add triggers, found three different things that could use triggers, no roadblocks
+* Zack : had to rework some of part 1 of p0, had some issues with reworking but figured it out, no roadblocks
+* Nassirou: working through trailheads to understand triggers better, having some trouble with that, made progress on project 0
+* Greg: Identified two places to add triggers in his org, designing how to implement those triggers, no roadblocks
+* Joseph: working through trigger trailheads, no roadblocks 
+
 7/12/2021
 
 * Blake: Worked on P0 and studying over the weekend, confident on the quiz, no roadblocks
