@@ -1,3 +1,11 @@
+7/14/2021
+
+* Blake: minor roadblock trying to figure out how to work with a trigger, getting ready to start testing
+* Greg: worked on triggers yesterday, ran into a roadblock trying to relate addresses, worked out a solution though
+* Nassirou: worked on his project, roadblock getting his triggers working, although he's figuring it out via trailhead
+* Zack: worked on testing one of his triggers, now working on testing the other trigger, no roadblocks
+* Joseph: worked on his project, no roadblocks
+
 7/13/2021
 
 * Blake: went through salesforce org to add triggers, found three different things that could use triggers, no roadblocks
