@@ -1,3 +1,11 @@
+7/15/2021
+
+* Blake: got his first two triggers done, needs to do testing for them, needs to understand testing better
+* Zack: got testing mostly done, 89% code coverage, need to rework some of the fields on his objects, no roablocks
+* Nassirou: worked on the exercise yesterday, got a bit stuck on it, worked on his project for 2 hours
+* Greg: worked on some trailheads, got his trigger to where he wants it, just needs to test it, no roadblocks
+* Joseph: worked on trailhead, worked on project, no roadblocks
+
 7/14/2021
 
 * Blake: minor roadblock trying to figure out how to work with a trigger, getting ready to start testing
