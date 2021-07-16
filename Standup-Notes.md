@@ -1,3 +1,11 @@
+7/16/2021
+
+* Blake: hit a roadblock with one of his triggers, intends to work on it over the weekend
+* Greg: thought his trigger was completely tested, found issues with it when manually testing it, fixed it, no roadblocks
+* Zack: basically done testing, worked on trailheads for automation, need to start automation, no roadblocks
+* Nassirou: working on trailheads, working on triggers, needs to work on testing, aims to be done testing by end of weekend
+* Joseph: working on project, no roadblocks
+
 7/15/2021
 
 * Blake: got his first two triggers done, needs to do testing for them, needs to understand testing better
