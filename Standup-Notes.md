@@ -1,3 +1,11 @@
+7/19/2021
+
+* Blake: got a lot done, finished triggers, one on requests and one on another object, added validation rule, got one approval process done, has a roadblock getting the approval process to run
+* Greg: worked on a trailhead for approval processes and validation rules, worked on completing his triggers and is currently testing them. Has planned out his validation rules
+* Zack: worked on project, only short one approval process, needs to work on his presentation, no roadblocks
+* Nassirou: worked on getting ready for the assessments today, reviewed the notes on revature pro, worked on the project, still working on testing, has two triggers working, working on his third one
+* Joseph: Worked on his project and presentation, no roadblocks
+
 7/16/2021
 
 * Blake: hit a roadblock with one of his triggers, intends to work on it over the weekend
