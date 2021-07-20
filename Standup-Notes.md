@@ -1,3 +1,10 @@
+7/20/2021
+
+* Greg: worked on getting his final trigger finished + tests, started on automation, no roadblocks
+* Nassirou: worked on his project, working on his triggers, major roadblock
+* Zack: project finished, working on presentation
+* Joseph: finishing up the project, working on presentation
+
 7/19/2021
 
 * Blake: got a lot done, finished triggers, one on requests and one on another object, added validation rule, got one approval process done, has a roadblock getting the approval process to run
