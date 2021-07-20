@@ -4,6 +4,7 @@
 * Nassirou: worked on his project, working on his triggers, major roadblock
 * Zack: project finished, working on presentation
 * Joseph: finishing up the project, working on presentation
+* Blake: figured out why his approval process wasn't working, working on flows + workflows + presentation, no roadblock
 
 7/19/2021
 
