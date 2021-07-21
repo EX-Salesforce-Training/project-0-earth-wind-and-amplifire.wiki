@@ -9,3 +9,6 @@
 * party info page
 * item list
 * item info page
+
+# Report
+* Quest death levels
