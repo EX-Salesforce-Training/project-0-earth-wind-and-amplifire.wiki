@@ -12,3 +12,4 @@
 
 # Report
 * Quest death levels
+* Party/Guild Member Quest History
