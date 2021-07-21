@@ -1,1 +1,15 @@
-f
+# Heroku
+
+## What is Heroku?
+
+## What is a dyno?
+
+## What languages does Heroku support?
+
+## What databases does heroku support?
+
+# External Email Apps
+
+## How can we integrate them with Salesforce
+
+## What features does that integration provide?
