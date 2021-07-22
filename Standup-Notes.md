@@ -1,3 +1,10 @@
+7/22/2021
+* Greg: went through the email setup in Salesforce trailhead
+* Nassirou: set up visual code, having issues connecting to his playground
+* Zack: Did a trailhead on SFDX, trouble pushing the metadata to the playground org
+* Joseph: researched the heroku databases, having trouble pushing to the git repo, maybe linux subsystem will work
+* Blake: made all the objects in the new org, added relationships to the objects, no roadblocks
+
 7/20/2021
 
 * Greg: worked on getting his final trigger finished + tests, started on automation, no roadblocks
