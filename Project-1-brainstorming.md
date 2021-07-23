@@ -16,12 +16,12 @@
 * What types of businesses request what danger level of quests
 
 # User Stories
-* Adventurers
-  * Create a party
-  * Find party members
-  * filter party member by level, class, etc
-  * Lightning Pages
-    * Party-related
+* Adventurers (hard)
+  * Create a party (easy)
+  * Find party members (easy)
+  * filter party member by level, class, etc (easy)
+  * Visual Force Pages (hard)
+    * Party-related (hard)
       * join a party
       * leave a party
       * create a party
@@ -31,28 +31,28 @@
       * members list
       * Currently accepting applications to join?
       * button / form to ask to join another party
-    * Quests
+    * Quests (hard)
       * view all available quests
       * start a quest (if they're at the right location)
       * view quest details for individual quest
-    * User Page
+    * User Page (hard)
       * travel to another location option
       * view gold, items, quests taken, quests completed, party history
-    * Guild hall page / guild hall list
+    * Guild hall page / guild hall list (hard)
       * Show info for guild
         * list of all related parties
         * list of available facilities
         * quest board
-    * Item Page
+    * Item Page (hard)
       * list item information
       * list item value
       * list properties, quantity
-* Parties
+* Parties (easy)
   * Party leader
     * should be able to approve / reject people asking to join a party
     * by default should be party leader upon party creation
   * scrub (non-leader)
-* Guild administrators
+* Guild administrators (intermediate)
   * Create a party
   * Find party members
   * filter party member by level, class, etc
@@ -64,7 +64,7 @@
     * view a visual representation of quest difficulty
     * view average level of players who completed a specific quest without dying
     * view the number of deaths of players graphed to player levels
-* Client
+* Client (easy)
   * make quests
   * make requirements for quest
   * be notified when a quest is completed or failed
