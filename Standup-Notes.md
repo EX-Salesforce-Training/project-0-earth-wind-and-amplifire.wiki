@@ -1,3 +1,9 @@
+7/23/2021
+* Blake: having issues with SFDX being finnicky, bit of a roadblock
+* Greg: did some trailheads on the assessments
+* Zack: did trailheads on service cloud + reports and dashboards to prepare for today, implemented Quest object for project 1
+* Joseph: studied for the assessments today
+
 7/22/2021
 * Greg: went through the email setup in Salesforce trailhead
 * Nassirou: set up visual code, having issues connecting to his playground
