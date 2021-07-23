@@ -27,6 +27,11 @@
   * assign a party to a quest
   * see all quests
   * guild members should only be able view quests assigned to a guild hall if they are assigned to that guild hall
+  * reports / dashboard
+    * summarize information to broadly categorize quests
+    * view a visual representation of quest difficulty
+    * view average level of players who completed a specific quest without dying
+    * view the number of deaths of players graphed to player levels
 * Client
   * make quests
   * make requirements for quest
