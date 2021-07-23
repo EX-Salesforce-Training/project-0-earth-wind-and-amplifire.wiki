@@ -19,6 +19,9 @@
 * Guild members
   * Create a party
   * Find party members
-  * Set party member requirements like level or class
+  * filter party member by level, class, etc
 * Guild administrators
+  * Create a party
+  * Find party members
+  * filter party member by level, class, etc
 * Client requests
