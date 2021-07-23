@@ -14,3 +14,8 @@
 * Quest death levels
 * Party/Guild Member Quest History
 * What types of businesses request what danger level of quests
+
+# User Stories
+* Guild members
+* Guild administrators
+* Client requests
