@@ -16,10 +16,42 @@
 * What types of businesses request what danger level of quests
 
 # User Stories
-* Guild members
+* Adventurers
   * Create a party
   * Find party members
   * filter party member by level, class, etc
+  * Lightning Pages
+    * Party-related
+      * join a party
+      * leave a party
+      * create a party
+      * view all parties they can join
+      * disallow joining more than one party
+      * lists out user party info
+      * members list
+      * Currently accepting applications to join?
+      * button / form to ask to join another party
+    * Quests
+      * view all available quests
+      * start a quest (if they're at the right location)
+      * view quest details for individual quest
+    * User Page
+      * travel to another location option
+      * view gold, items, quests taken, quests completed, party history
+    * Guild hall page / guild hall list
+      * Show info for guild
+        * list of all related parties
+        * list of available facilities
+        * quest board
+    * Item Page
+      * list item information
+      * list item value
+      * list properties, quantity
+* Parties
+  * Party leader
+    * should be able to approve / reject people asking to join a party
+    * by default should be party leader upon party creation
+  * scrub (non-leader)
 * Guild administrators
   * Create a party
   * Find party members
