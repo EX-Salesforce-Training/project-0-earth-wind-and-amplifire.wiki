@@ -17,5 +17,6 @@
 
 # User Stories
 * Guild members
+* * test
 * Guild administrators
 * Client requests
