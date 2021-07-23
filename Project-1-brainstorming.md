@@ -17,6 +17,8 @@
 
 # User Stories
 * Guild members
-  * test
+  * Create a party
+  * Find party members
+  * Set party member requirements
 * Guild administrators
 * Client requests
