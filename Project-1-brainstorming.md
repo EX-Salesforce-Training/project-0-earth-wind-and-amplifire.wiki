@@ -24,4 +24,11 @@
   * Create a party
   * Find party members
   * filter party member by level, class, etc
-* Client requests
+  * assign a party to a quest
+  * see all quests
+  * guild members should only be able view quests assigned to a guild hall if they are assigned to that guild hall
+* Client
+  * make quests
+  * make requirements for quest
+  * be notified when a quest is completed or failed
+  * be able to edit until its accepted by a party/guild member
